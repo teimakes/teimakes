@@ -2,7 +2,7 @@
 
 Principal Software Engineer at Samsung Electronics, working on applied AI, LLM evaluation, tool integration, and AI product engineering.
 
-My software engineering background spans Android platforms and LLM-powered Bixby. I hold an M.S. from Seoul National University and enjoy making complex technical ideas practical through engineering, research collaboration, and teaching.
+My software engineering background spans LLM-powered Bixby and Android platforms. I hold an M.S. from Seoul National University and enjoy making complex technical ideas practical through engineering, research collaboration, and teaching.
 
 ## Areas of work
 
